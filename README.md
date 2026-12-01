@@ -78,7 +78,7 @@
 - Instagram: https://www.instagram.com/bellsystem.company
 - YouTube: https://www.youtube.com/channel/UC26ziaUMzpUfTORYLy50IdQ
 - Pinterest: https://www.pinterest.com/bellsystem35/
-- LinkedIn: https://www.linkedin.com/company/bellsystem35/
+- LinkedIn (صفحة الشركة): https://www.linkedin.com/company/144751921/
 - X: https://x.com/system_bel46484
 - GitHub: https://github.com/bellsystem35
 

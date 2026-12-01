@@ -26,7 +26,7 @@
 - Pinterest: https://www.pinterest.com/bellsystem35/
 - LinkedIn: https://www.linkedin.com/company/bellsystem35/
 - X: https://x.com/system_bel46484
-- WhatsApp: https://wa.me/971528913062
+- WhatsApp: https://wa.me/971559550350
 - 2GIS: https://2gis.ae/ar/sharjah/firm/70000001097609823
 
 ## 4. سياسة sameAs
@@ -52,8 +52,8 @@
 
 لـ BELL SYSTEM يجب الحفاظ على رقم التواصل الرسمي بصيغة دولية متسقة حيثما أمكن:
 
-- Phone: +971 52 891 3062
-- WhatsApp: https://wa.me/971528913062
+- Phone: +971 55 955 0350
+- WhatsApp: https://wa.me/971559550350
 
 أي بيانات تخص الشركة الأم Al Nahrayn Compony يجب عدم افتراض أنها مطابقة لبيانات الفرع ما لم تكن مستخدمة فعليًا للشركة الأم.
 

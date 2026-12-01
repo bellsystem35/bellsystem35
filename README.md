@@ -76,7 +76,7 @@
 
 - TikTok: https://www.tiktok.com/@bellsystem35
 - Instagram: https://www.instagram.com/bellsystem.company
-- YouTube: https://www.youtube.com/@%D8%B4%D8%B1%D9%83%D8%A9%D8%AA%D8%B3%D9%84%D9%8A%D9%83%D9%85%D8%AC%D8%A7%D8%B1%D9%8A%D9%81%D9%8A%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D9%82%D8%A9
+- YouTube: https://www.youtube.com/channel/UC26ziaUMzpUfTORYLy50IdQ
 - Pinterest: https://www.pinterest.com/bellsystem35/
 - LinkedIn: https://www.linkedin.com/company/bellsystem35/
 - X: https://x.com/system_bel46484

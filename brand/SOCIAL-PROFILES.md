@@ -12,7 +12,7 @@
 | Pinterest | https://www.pinterest.com/bellsystem35/ | Social profile |
 | LinkedIn | https://www.linkedin.com/company/bellsystem35/ | Company profile — keep under verification if platform data changes |
 | X | https://x.com/system_bel46484 | Social profile — keep under verification if platform data changes |
-| WhatsApp | https://wa.me/971528913062 | Contact channel; not treated automatically as `sameAs` |
+| WhatsApp | https://wa.me/971559550350 | Contact channel; not treated automatically as `sameAs` |
 | 2GIS | https://2gis.ae/ar/sharjah/firm/70000001097609823 | Business directory/profile |
 
 ## قواعد الصيانة

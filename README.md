@@ -68,9 +68,8 @@
 
 ## 📞 التواصل الرسمي للفرع
 
-- الهاتف: +971 52 891 3062
-- WhatsApp: https://wa.me/971528913062
-- Google Maps: https://maps.app.goo.gl/gVnEnegbrcvJNBu39
+- الهاتف المعتمد: +971 55 955 0350
+- WhatsApp: https://wa.me/971559550350
 - 2GIS: https://2gis.ae/ar/sharjah/firm/70000001097609823
 
 ## 📱 المنصات الرسمية المرتبطة بـ BELL SYSTEM

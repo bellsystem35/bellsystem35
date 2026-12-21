@@ -10,6 +10,7 @@
 ## 🌐 الهوية الرقمية الرسمية
 
 - الموقع الرسمي لـ BELL SYSTEM: https://bellsystem35.com/
+- [حجز الخدمات عبر الموقع الرسمي](https://bellsystem35.com/book-service/)
 - GitHub: https://github.com/bellsystem35
 - GitHub Pages: https://bellsystem35.github.io/-24-BELL-SYSTEM/
 
@@ -92,7 +93,7 @@
 
 ## 📊 التتبع
 
-الأحداث الأساسية: `phone_click` و`whatsapp_click` و`lead_form_submit`. النقر لا يعني بالضرورة Lead مكتملًا، ويجب اختبار التتبع في بيئة الإنتاج باستخدام المعرفات الحقيقية فقط.
+تقيس `phone_click` و`whatsapp_click` النقرات فقط، ولا تثبت إجراء مكالمة أو إرسال رسالة. يُستخدم `generate_lead` في صفحة الحجز عند ظهور تأكيد استلام الطلب؛ لا يُعدّ ذلك تأكيدًا لموعد الزيارة أو لوصول إشعار البريد. راجع [دليل التتبع](documentation/tracking.md) قبل الاختبار، ولا تستخدم بيانات عملاء حقيقية في الاختبارات.
 
 ## 🧩 Structured Data / Schema
 
